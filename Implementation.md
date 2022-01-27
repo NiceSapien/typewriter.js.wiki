@@ -6,7 +6,7 @@ Typewriter allows you to animate HTML elements that contain text.
 #### Super-easy!
 Include a script tag inside the head tag:
 ```html
-<script src="https://cdn.jsdelivr.net/npm/@nicesapien/typewriter.js@0.0.1/typewriter.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@nicesapien0/typewriter.js/typewriter.js"></script>
 ```
 
 [(More CDN Providers)](https://github.com/NiceSapien/typewriter.js/wiki/CDN-Providers)
