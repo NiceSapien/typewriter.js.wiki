@@ -1,10 +1,10 @@
 ## Unpkg
 ```html
-<script src="https://unpkg.com/@nicesapien/typewriter.js@0.0.1/typewriter.js"></script>
+<script src="https://unpkg.com/@nicesapien0/typewriter.js/typewriter.js"></script>
 ```
 ## JsDelivr
 ```html
-<script src="https://cdn.jsdelivr.net/npm/@nicesapien/typewriter.js@0.0.1/typewriter.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@nicesapien0/typewriter.js/typewriter.js"></script>
 ```
 ## From our site
 ```html
